@@ -7,6 +7,18 @@ date: 2026-09-28
 <div class="publications-list">
 
 <article class="publication-entry">
+  <h2>Contextual Cascade Browsing Bandits</h2>
+  <p class="publication-authors"><strong>Taehyun Hwang<sup>*</sup></strong>, Hyunjun Choi<sup>*</sup>, Min-hwan Oh</p>
+  <p class="publication-venue">International Conference on Learning Representations (<strong>ICLR</strong>), 2027</p>
+</article>
+
+<article class="publication-entry">
+  <h2>Ensemble Sampling with Optimistic Refreshes for Behavior Foundation Models</h2>
+  <p class="publication-authors">Byeongchan Kim<sup>*</sup>, <strong>Taehyun Hwang<sup>*</sup></strong>, Min-hwan Oh</p>
+  <p class="publication-venue">International Conference on Learning Representations (<strong>ICLR</strong>), 2027</p>
+</article>
+
+<article class="publication-entry">
   <h2><a href="https://openreview.net/pdf?id=cC5lywZ79h">Linear Ensemble Sampling with Smaller Ensembles</a></h2>
   <p class="publication-authors"><strong>Taehyun Hwang</strong>, Min-hwan Oh</p>
   <p class="publication-venue">Neural Information Processing Systems (<strong>NeurIPS</strong>), 2026</p>
