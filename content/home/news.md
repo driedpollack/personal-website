@@ -13,7 +13,7 @@ design:
 
 <div class="news-list">
   <div class="news-row">
-    <span class="news-date">Sep 2026</span>
+    <span class="news-date">Dec 2026</span>
     <span><a href="./publications/">2 papers accepted at <strong>ICLR 2027</strong></a></span>
   </div>
   <div class="news-row">
